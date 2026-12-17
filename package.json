@@ -1,7 +1,14 @@
+
 {
-  "name": "flashtransfer-server",
-  "version": "0.1.0",
+  "name": "flashtransfer",
+  "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "node --watch index.js", "start": "node index.js" },
-  "dependencies": { "express": "^4.21.2", "socket.io": "^4.8.1" }
+  "scripts": {
+    "build": "unzip -o FlashTransfer-MVP.zip && cd flashtransfer/client && npm install && npm run build",
+    "start": "node flashtransfer/server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
 }
