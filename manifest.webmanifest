@@ -1,0 +1,10 @@
+{
+  "name": "FlashTransfer",
+  "short_name": "FlashTransfer",
+  "description": "Transférez des fichiers entre vos appareils.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10182b",
+  "theme_color": "#10182b",
+  "icons": []
+}
