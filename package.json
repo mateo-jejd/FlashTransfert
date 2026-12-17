@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "unzip -o FlashTransfer-MVP.zip && cd flashtransfer/client && npm install && npm run build",
-    "start": "node flashtransfer/server/index.js"
+    "build": "unzip -o FlashTransfer-MVP.zip && cd FlashTransfer-MVP/client && npm install && npm run build",
+    "start": "node FlashTransfer-MVP/server/index.js"
   },
   "dependencies": {
     "express": "^4.21.2",
